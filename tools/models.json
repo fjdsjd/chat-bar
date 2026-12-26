@@ -1,0 +1,112 @@
+[
+  {
+    "group": "voice",
+    "path": "voice/contour.npz",
+    "url": "https://github.com/fjdsjd/chat-bar/releases/download/models-v1.0.2/contour.npz",
+    "size": 307370,
+    "sha256": "85647a2ef09306ea631eb6b3fe5ad2e119e2eba316a4a2f45da4dde87c310bfa"
+  },
+  {
+    "group": "voice",
+    "path": "voice/gsv/fanxuner-v2pro.pth",
+    "url": "https://github.com/fjdsjd/chat-bar/releases/download/models-v1.0.2/fanxuner-v2pro.pth",
+    "size": 162257846,
+    "sha256": "855272862b6086ecc1c48921b1b4e660411bc1fdfd3543c1209996d146655023"
+  },
+  {
+    "group": "voice",
+    "path": "voice/gsv/fanxuner-v5turbo.pth",
+    "url": "https://github.com/fjdsjd/chat-bar/releases/download/models-v1.0.2/fanxuner-v5turbo.pth",
+    "size": 766395088,
+    "sha256": "c1e523d73dff232a3cf6e0efd72dbe7e4c3e9a3a50d22714baa95535e78e4b9e"
+  },
+  {
+    "group": "voice",
+    "path": "voice/gsv/fanxuner.ckpt",
+    "url": "https://github.com/fjdsjd/chat-bar/releases/download/models-v1.0.2/fanxuner.ckpt",
+    "size": 155307263,
+    "sha256": "21de20b562f63c7bb29d7ff213834128496f405bbb930525b5be75a2881dddbb"
+  },
+  {
+    "group": "voice",
+    "path": "voice/gsv/report.json",
+    "url": "https://github.com/fjdsjd/chat-bar/releases/download/models-v1.0.2/report.json",
+    "size": 647,
+    "sha256": "1117e3fe5e4afe623e5df07817cfabcdeab59f9eb91e945325d704f492704ad4",
+    "required_fields": {
+      "clips": 709,
+      "source_commit": "6d51ffceafbf240145619af4c92408a6e54b7924",
+      "phones_sha256": "e3138e8e7d1a23003078c52fa9a5a49b3dc8f22e162efc1f9534fe90e4fb367e",
+      "sources_sha256": "b38ca550c94e9b16b25f38c9c58e9d9963f9582ec4abef15bfb9070d4edb01a8",
+      "semantic_sha256": "3b52eeac677d03702edefa465d6aed6cd6a0c8364d04e73a4c1451d781628d1e",
+      "checkpoints": {
+        "fanxuner.ckpt": "21de20b562f63c7bb29d7ff213834128496f405bbb930525b5be75a2881dddbb",
+        "fanxuner-v2pro.pth": "855272862b6086ecc1c48921b1b4e660411bc1fdfd3543c1209996d146655023",
+        "fanxuner-v5turbo.pth": "c1e523d73dff232a3cf6e0efd72dbe7e4c3e9a3a50d22714baa95535e78e4b9e"
+      }
+    }
+  },
+  {
+    "group": "lora",
+    "path": "voice/gsv/v5turbo-lora.safetensors",
+    "url": "https://github.com/fjdsjd/chat-bar/releases/download/models-v1.0.2/v5turbo-lora.safetensors",
+    "size": 5787664,
+    "sha256": "fa914c15a37625a359ab1168a23839d409e512a41fe1bb05b72f0713a25d8432"
+  },
+  {
+    "group": "upstream",
+    "path": "models/local.gguf",
+    "url": "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/a06e946bb6b655725eafa393f4a9745d460374c9/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+    "size": 2497281120,
+    "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597"
+  },
+  {
+    "group": "upstream",
+    "path": "models/asr/model.int8.onnx",
+    "url": "https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/resolve/2365baeacb507f821a0c8120fcee3d484dba7a07/model.int8.onnx",
+    "size": 239233841,
+    "sha256": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51"
+  },
+  {
+    "group": "upstream",
+    "path": "models/asr/tokens.txt",
+    "url": "https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/resolve/2365baeacb507f821a0c8120fcee3d484dba7a07/tokens.txt",
+    "size": 315894,
+    "sha256": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc"
+  },
+  {
+    "group": "upstream",
+    "path": "sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/LICENSE",
+    "url": "https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/resolve/2365baeacb507f821a0c8120fcee3d484dba7a07/LICENSE",
+    "size": 71,
+    "sha256": "221c6df10b0931a5629adad671ea48fb7747e034c414b6d2bfa275bc3dd4ea17"
+  },
+  {
+    "group": "upstream",
+    "path": "voice/gsv/GPT-SoVITS/GPT_SoVITS/pretrained_models/gsv-v5-pretrained/vocoder.pth",
+    "url": "https://huggingface.co/lj1995/GPT-SoVITS/resolve/8f8857563c040d542de108a2c18b0425abd6c9c5/gsv-v5-pretrained/vocoder.pth",
+    "size": 57761163,
+    "sha256": "b7543c83222aa2105bb4efb56845086bc5f2eeba61243d723ffa062052b3221f"
+  },
+  {
+    "group": "upstream",
+    "path": "voice/gsv/GPT-SoVITS/GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large/config.json",
+    "url": "https://huggingface.co/lj1995/GPT-SoVITS/resolve/8f8857563c040d542de108a2c18b0425abd6c9c5/chinese-roberta-wwm-ext-large/config.json",
+    "size": 963,
+    "sha256": "3d57de2fd7e80d0e5c8ff194f0bbb6baa10df7e43fc262a0cc71298a78b0a3e5"
+  },
+  {
+    "group": "upstream",
+    "path": "voice/gsv/GPT-SoVITS/GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large/tokenizer.json",
+    "url": "https://huggingface.co/lj1995/GPT-SoVITS/resolve/8f8857563c040d542de108a2c18b0425abd6c9c5/chinese-roberta-wwm-ext-large/tokenizer.json",
+    "size": 268962,
+    "sha256": "173796956820ea27bd14f76bf28162607ff4254807e2948253eb5b46f5bb643b"
+  },
+  {
+    "group": "upstream",
+    "path": "voice/gsv/GPT-SoVITS/GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large/pytorch_model.bin",
+    "url": "https://huggingface.co/lj1995/GPT-SoVITS/resolve/8f8857563c040d542de108a2c18b0425abd6c9c5/chinese-roberta-wwm-ext-large/pytorch_model.bin",
+    "size": 651225145,
+    "sha256": "e53a693acc59ace251d143d068096ae0d7b79e4b1b503fa84c9dcf576448c1d8"
+  }
+]

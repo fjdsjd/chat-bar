@@ -55,6 +55,16 @@
 !/tools/voice_benchmark.py
 !/tools/voice_stream_check.py
 !/tools/shot.py
+!/tools/restore_models.py
+!/tools/models.json
+
+!/docs/
+!/docs/media/
+!/docs/media/header.svg
+!/docs/media/duel.gif
+!/docs/media/cards.gif
+!/docs/media/chat.gif
+!/docs/models.md
 
 /.runtime/
 /userdata/

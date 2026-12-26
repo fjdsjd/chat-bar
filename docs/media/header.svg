@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 310" width="1440" height="310" role="img" aria-labelledby="title">
+  <title id="title">Chat Bar · 酒鬼女神的酒诡 · AI 对战 MOD</title>
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".65" r=".65">
+      <stop stop-color="#5c102c"/><stop offset=".54" stop-color="#290b1d"/><stop offset="1" stop-color="#0c0710"/>
+    </radialGradient>
+    <linearGradient id="card" x2=".7" y2="1">
+      <stop stop-color="#4a1029"/><stop offset="1" stop-color="#170917"/>
+    </linearGradient>
+    <radialGradient id="bloom">
+      <stop stop-color="#fc105b" stop-opacity=".6"/><stop offset="1" stop-color="#e30d64" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shot" x2="0" y2="1">
+      <stop stop-color="#fff7f8"/><stop offset=".24" stop-color="#ff98ca"/><stop offset=".7" stop-color="#ff4385"/><stop offset="1" stop-color="#ffdee9"/>
+    </linearGradient>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="5" cy="5" r="1.6" fill="#d5638f" opacity=".12"/></pattern>
+    <path id="star" d="M0 -15 Q2 -2 11 0 Q2 2 0 15 Q-2 2 -11 0 Q-2 -2 0 -15Z"/>
+    <g id="flourish" fill="#ff86b5">
+      <path d="M0 0H400v1H0zM400 .5l10 -4 10 4 -10 4z"/>
+      <use xlink:href="#star" transform="translate(432 .5) scale(.54)"/>
+    </g>
+    <g id="corner" fill="none" stroke="#d74376">
+      <path d="M20 95V46Q46 45 46 20H110M26 83V52Q51 51 52 26H99"/>
+      <use xlink:href="#star" transform="translate(26 26) scale(.65)" stroke="none" fill="#ff7097"/>
+    </g>
+    <path id="heart" d="M0 21C-6 12 -25 2 -21 -10Q-15 -24 0 -12Q15 -24 21 -10C25 2 6 12 0 21Z"/>
+    <g id="back">
+      <rect x="-58" y="-87" width="116" height="174" rx="8" fill="#0d0610" stroke="#09040a" stroke-width="9"/>
+      <rect x="-58" y="-87" width="116" height="174" rx="8" fill="url(#card)" stroke="#ffc4ca" stroke-width="2.3"/>
+      <path d="M-51 -66l14 -14H37l14 14V66L37 80H-37l-14 -14Z M0 -72L44 0 0 72 -44 0Z" stroke="#c93767" stroke-width="1.6" fill="none"/>
+      <path fill="none" stroke="#882249" d="M-44 -54L0 -29 44 -54 29 0 44 54 0 29 -44 54 -29 0Z"/>
+      <circle r="32" fill="#200617" stroke="#ff6297" stroke-width="1.5"/>
+      <use xlink:href="#star" transform="translate(0 -50) scale(.65)" fill="#ff9cbe"/>
+      <use xlink:href="#star" transform="translate(0 50) scale(.65)" fill="#ff9cbe"/>
+      <use xlink:href="#heart" fill="#ff1767"/>
+      <path d="M-4 -14Q-21 -8 -26 -24Q-27 -7 -16 -5M4 -14Q21 -8 26 -24Q27 -7 16 -5" fill="#ffacbd"/>
+      <path d="M-13 -6L-4 -1 -12 0ZM13 -6L4 -1 12 0Z" fill="#2b031a"/>
+      <g fill="#ff75a2">
+        <use xlink:href="#heart" transform="translate(-34 -62) scale(.26)"/>
+        <use xlink:href="#heart" transform="translate(34 62) scale(-.26)"/>
+      </g>
+    </g>
+    <g id="glass">
+      <ellipse rx="88" ry="109" fill="url(#bloom)"/>
+      <ellipse cy="57" rx="55" ry="8" fill="#130410"/>
+      <path d="M-41 -54L-29 50Q0 64 29 50L41 -54Z" fill="#9b1e57" stroke="#190516" stroke-width="9" stroke-linejoin="round"/>
+      <path d="M-41 -54L-29 50Q0 64 29 50L41 -54Z" stroke="#ffeff8" stroke-width="3.5" fill="#f6a6ce" fill-opacity=".35"/>
+      <path d="M-35 -32L-26 38Q0 49 26 38L35 -32Z" fill="url(#shot)"/>
+      <ellipse cy="-32" rx="35" ry="6.5" fill="#ff528e" stroke="#fff3e9" stroke-width="2"/>
+      <ellipse cy="-54" rx="41" ry="7.5" fill="#f979a3" stroke="#fffcfb" stroke-width="4"/>
+      <path d="M-32 -44L-23 29M31 -43L27 -12M-21 47Q0 54 21 47" stroke="#fff9fe" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <use xlink:href="#heart" transform="translate(0 8) scale(.68)" fill="#fff2f4"/>
+    </g>
+    <!-- Custom lettering -->
+    <path id="a" fill-rule="evenodd" d="M0 118V103H8L28 15H22V0H84V15H78L99 103H106V118H60V103H68L65 87H36L33 103H42V118ZM50 21L40 69H61Z"/>
+    <g id="wordmark" transform="skewX(-8)" fill-rule="evenodd">
+      <path d="M91 41H65V26L59 20H40L34 26V92L40 98H59L65 92V76H91V101L73 118H20L4 102V16L20 0H73L91 17Z"/>
+      <path transform="translate(104)" d="M0 0H44V15H37V47H64V15H57V0H101V15H93V103H101V118H57V103H64V68H37V103H44V118H0V103H8V15H0Z"/>
+      <use xlink:href="#a" x="211"/>
+      <path transform="translate(311)" d="M0 0H95V38H76V20H62V103H72V118H23V103H33V20H19V38H0Z"/>
+      <path transform="translate(458)" d="M0 0H75L92 16V48L81 58L94 69V101L77 118H0V103H8V15H0ZM36 20V48H59L64 43V25L59 20ZM36 67V98H60L65 93V72L60 67Z"/>
+      <use xlink:href="#a" x="558"/>
+      <path transform="translate(671)" d="M0 0H76L92 16V54L78 67L94 103H102V118H66L47 72H36V103H44V118H0V103H8V15H0ZM36 20V52H58L64 46V26L58 20Z"/>
+    </g>
+  </defs>
+  <rect width="1440" height="310" rx="14" fill="url(#bg)"/>
+  <rect width="1440" height="310" rx="14" fill="url(#dots)"/>
+  <path d="M20 95V215M1420 95V215M110 20H1330M110 290H1330" stroke="#94325c"/>
+  <use xlink:href="#corner"/><use xlink:href="#corner" transform="translate(1440) scale(-1 1)"/>
+  <use xlink:href="#corner" transform="translate(0 310) scale(1 -1)"/><use xlink:href="#corner" transform="translate(1440 310) scale(-1)"/>
+  <ellipse cx="170" cy="160" rx="191" ry="150" fill="url(#bloom)" opacity=".55"/>
+  <use xlink:href="#back" transform="translate(135 155) rotate(-19)"/>
+  <use xlink:href="#back" transform="translate(207 163) rotate(11)"/>
+  <g fill="#ffd0d0">
+    <use xlink:href="#star" transform="translate(70 90) scale(.85)"/><use xlink:href="#star" transform="translate(278 218) scale(1.3)"/>
+    <use xlink:href="#star" transform="translate(263 54) scale(.6)"/><use xlink:href="#star" transform="translate(297 232) scale(.5)"/>
+    <use xlink:href="#star" transform="translate(1186 103) scale(.65)"/><use xlink:href="#star" transform="translate(1353 90) scale(1.25)"/>
+    <use xlink:href="#star" transform="translate(1376 106) scale(.52)"/>
+  </g>
+  <use xlink:href="#glass" transform="translate(1195 169) rotate(-10) scale(.81)"/>
+  <use xlink:href="#glass" transform="translate(1332 169) rotate(10) scale(.81)"/>
+  <use xlink:href="#glass" transform="translate(1264 155) scale(1.2)"/>
+  <g transform="translate(342 72)">
+    <use xlink:href="#wordmark" transform="translate(0 9)" fill="#f3085c" stroke="#170816" stroke-width="6"/>
+    <use xlink:href="#wordmark" fill="#fff3de" stroke="#170816" stroke-width="3" paint-order="stroke"/>
+    <use xlink:href="#star" transform="translate(423 59) scale(1.9)" fill="#ff2569"/>
+  </g>
+  <g text-anchor="middle" font-family="'Segoe UI', Arial, 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <text x="723" y="51" font-weight="700" font-size="16" letter-spacing="7" fill="#ff9fbc">AFTER HOURS</text>
+    <text x="723" y="253" font-weight="700" font-size="35" letter-spacing="5" fill="#ffe3d8">酒鬼女神的酒诡<tspan fill="#ff4a89"> ✦ </tspan>AI 对战 MOD</text>
+  </g>
+  <use xlink:href="#flourish" transform="translate(337 240) scale(.145 1)"/><use xlink:href="#flourish" transform="translate(1103 240) scale(-.145 1)"/>
+  <path d="M340 45H586M854 45H1100" stroke="#d73e76"/>
+</svg>
