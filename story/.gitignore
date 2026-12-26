@@ -1,0 +1,5 @@
+.extract/
+bin/
+obj/
+__pycache__/
+*.log

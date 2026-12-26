@@ -1,0 +1,4 @@
+# Preserve original bytes including batch file encodings and line endings.
+* -text
+*.py diff=python
+*.cs diff=csharp

@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\.runtime\parser.local.props" Condition="Exists('..\.runtime\parser.local.props')" />
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ParserPath Condition="'$(ParserPath)' == ''">$(MSBuildProjectDirectory)\..\.runtime\parser</ParserPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(ParserPath)\*.dll" Exclude="$(ParserPath)\Extractor.dll" />
+  </ItemGroup>
+</Project>
